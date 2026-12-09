@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Caio Fodra — Desenvolvedor Backend e de IA em Curitiba. LLMs, RAG e sistemas multi-agente.">
+  <title>Caio Fodra — Backend &amp; IA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="brand" href="#sobre">Caio Fodra</a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="sobre">
+      <p class="eyebrow">Curitiba, Brasil</p>
+      <h1>Caio Fodra</h1>
+      <p class="subtitle">Desenvolvedor Backend &amp; IA</p>
+      <p class="lede">Trabalho com LLMs, RAG e sistemas multi-agente em produção — da ideia ao serviço no ar, com foco em respostas confiáveis e verificáveis.</p>
+      <p class="actions">
+        <a class="button" href="#projetos">Ver projetos</a>
+        <a class="button button-secondary" href="https://github.com/caio-fodra/curriculum-vitae" target="_blank" rel="noopener">Baixar CV</a>
+      </p>
+      <ul class="skills" aria-label="Tecnologias">
+        <li>Python</li>
+        <li>FastAPI</li>
+        <li>LLMs</li>
+        <li>RAG</li>
+        <li>CrewAI</li>
+        <li>Computer Vision</li>
+        <li>TensorFlow / Keras</li>
+        <li>scikit-learn</li>
+        <li>PostgreSQL</li>
+        <li>Docker</li>
+        <li>AWS</li>
+      </ul>
+    </section>
+
+    <section class="section" id="sobre-detalhe" aria-labelledby="sobre-titulo">
+      <h2 id="sobre-titulo">Sobre</h2>
+      <p>Sou desenvolvedor Backend e de IA na Go On Associated, em Curitiba. Meu trabalho hoje é construir serviços web em produção com LLMs — em especial sistemas multi-agente e RAG — e antes disso passei por automação com RPA e low-code (Power Platform, UiPath e Automation Anywhere).</p>
+      <p>Estou cursando Bacharelado em Sistemas de Informação na UTFPR (2020–presente) e seguindo a trilha Cloud Engineer 4.0 — AWS, Databricks, Snowflake, BigQuery e Microsoft Fabric.</p>
+      <p>Também trabalho com Java e JavaScript/TypeScript (Node.js), REST APIs, Spring Boot e microsserviços, com PostgreSQL, MongoDB e SQL.</p>
+    </section>
+
+    <section class="section" id="projetos" aria-labelledby="projetos-titulo">
+      <h2 id="projetos-titulo">Projetos</h2>
+      <p class="section-intro">Projetos pessoais, com código aberto no GitHub.</p>
+      <div class="cards">
+        <article class="card">
+          <h3><a href="https://github.com/caio-fodra/DocuMind" target="_blank" rel="noopener">DocuMind</a></h3>
+          <p>API backend de um assistente de documentos em FastAPI: cadastra e indexa documentos e responde perguntas usando apenas o conteúdo cadastrado, por TF-IDF e similaridade de cosseno — sem geração por LLM — com nível de confiança, fontes e visibilidade por perfil.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>RAG</li><li>TF-IDF</li></ul>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/caio-fodra/computer-vision-project" target="_blank" rel="noopener">computer-vision-project</a></h3>
+          <p>Reconhecimento de gestos da mão em tempo real pela webcam: o MediaPipe Hands extrai 21 landmarks, convertidos em 63 features normalizadas e classificados por um modelo MLP (scikit-learn), com coleta de exemplos e treino próprios.</p>
+          <ul class="tags"><li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>scikit-learn</li></ul>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/caio-fodra/Osiris" target="_blank" rel="noopener">Osiris</a></h3>
+          <p>Bot de Telegram para controle de gastos pessoais: a despesa enviada em uma linha vira um lançamento com categoria, orçamento por categoria, parcelamento e contas fixas. Roda em Cloudflare Workers com D1 e tem uma página web mensal de leitura.</p>
+          <ul class="tags"><li>JavaScript</li><li>Cloudflare Workers</li><li>D1</li><li>Telegram</li></ul>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/caio-fodra/OpenMeteoAgent" target="_blank" rel="noopener">OpenMeteoAgent</a></h3>
+          <p>Agente LLM com tool calling: roda um modelo local via Ollama e chama uma ferramenta de previsão do tempo da API Open-Meteo quando necessário, respondendo em português, com interface de chat em Gradio.</p>
+          <ul class="tags"><li>Python</li><li>LLM agent</li><li>Tool calling</li><li>Ollama</li><li>Gradio</li></ul>
+        </article>
+      </div>
+      <p class="more"><a href="https://github.com/caio-fodra?tab=repositories" target="_blank" rel="noopener">Ver todos os repositórios no GitHub →</a></p>
+    </section>
+
+    <section class="section" id="experiencia" aria-labelledby="experiencia-titulo">
+      <h2 id="experiencia-titulo">Experiência</h2>
+      <article class="job">
+        <h3>Go On Associated — Backend &amp; IA</h3>
+        <p class="job-meta">Atualmente · Curitiba</p>
+        <ul>
+          <li>Leitor inteligente de PDFs com LLMs e agentes CrewAI, em produção, com cerca de 90% de acurácia.</li>
+          <li>Portal GPS (Cargill) — sustentação de um portal com base de 26 mil clientes.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" id="contato" aria-labelledby="contato-titulo">
+      <h2 id="contato-titulo">Contato</h2>
+      <p>Quer falar sobre uma vaga, um projeto ou colaborar? Me encontre aqui:</p>
+      <ul class="contact-list">
+        <li><a href="mailto:caiofodra@proton.me">caiofodra@proton.me</a></li>
+        <li><a href="https://linkedin.com/in/caiofodra" target="_blank" rel="noopener">LinkedIn — linkedin.com/in/caiofodra</a></li>
+        <li><a href="https://github.com/caio-fodra" target="_blank" rel="noopener">GitHub — github.com/caio-fodra</a></li>
+        <li><a href="https://github.com/caio-fodra/curriculum-vitae" target="_blank" rel="noopener">Currículo (CV) — em inglês e português, no repositório curriculum-vitae</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Caio Fodra — Curitiba, Brasil · Feito com HTML e CSS, sem frameworks.</p>
+  </footer>
+</body>
+</html>
