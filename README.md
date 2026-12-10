@@ -1,7 +1,8 @@
 # caiofodra-dev
 
-Meu site pessoal: https://caio-fodra.github.io/caiofodra-dev
+Meu site pessoal, em https://caio-fodra.github.io/caiofodra-dev.
 
-Uma página só, em HTML e CSS (`index.html` e `styles.css`). A fonte é a Literata, servida pelo próprio site a partir de `fonts/` (licença SIL OFL em `fonts/OFL.txt`).
+Uma página em HTML e CSS. A fonte é a Literata, servida pelo próprio site (licença SIL OFL
+em fonts/OFL.txt). Publicado pelo GitHub Pages a partir da main.
 
-Publicado pelo GitHub Pages a partir da branch `main`, pasta raiz.
+Para falar comigo: caiofodra@proton.me
